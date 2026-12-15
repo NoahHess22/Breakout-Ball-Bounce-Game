@@ -13,7 +13,7 @@ Spacebar - Start/restart continue button
 
 1.
    ```bash
-   git clone [https://github.com/NoahHess22/Breakout-Ball-Bounce-Game.git](https://github.com/NoahHess22/Breakout-Ball-Bounce-Game.git)
+   git clone https://github.com/NoahHess22/Breakout-Ball-Bounce-Game.git
    cd Breakout-Ball-Bounce-Game
    ```
 
