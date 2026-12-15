@@ -24,5 +24,5 @@ Spacebar - Start/restart continue button
 
 3.
    ```bash
-   python main.py
+   python BounceBallGame.py
    ```
